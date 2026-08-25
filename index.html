@@ -13,6 +13,19 @@
 </head>
 <body class="is-loading">
 
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true">
+  <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.88.3 1.72.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.88.4 1.81.67 2.81.7A2 2 0 0 1 22 16.92z"/>
+  </symbol>
+  <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="20" height="16" x="2" y="4" rx="2"/>
+    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+  </symbol>
+  <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.884 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+  </symbol>
+</svg>
+
 <!-- ===== PRELOADER ===== -->
 <div class="preloader" id="preloader">
   <div class="preloader-glow"></div>
@@ -51,7 +64,7 @@
     </nav>
 
     <div class="nav-cta">
-      <a href="tel:+919130442244" class="btn btn-ghost-sm"><svg class="mail-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.05 2.5a7.5 7.5 0 0 1 6.45 6.45M14.05 6.5a3.5 3.5 0 0 1 2.45 2.45M20.5 16.5v2.5a2 2 0 0 1-2.18 2c-3.2-.35-6.28-1.44-8.98-3.18a17.5 17.5 0 0 1-5.16-5.16C2.44 9.96 1.35 6.88 1 3.68A2 2 0 0 1 2.99 1.5h2.5a2 2 0 0 1 2 1.72c.12.9.35 1.78.68 2.62a2 2 0 0 1-.45 2.11L6.6 9.07a13.5 13.5 0 0 0 5.33 5.33l1.12-1.12a2 2 0 0 1 2.11-.45c.84.33 1.72.56 2.62.68a2 2 0 0 1 1.72 2.03z"/></svg> 9130442244</a>
+      <a href="tel:+919130442244" class="btn btn-ghost-sm"><svg class="icon icon-sm" aria-hidden="true"><use href="#icon-phone"/></svg> 9130442244</a>
       <a href="#contact" class="btn btn-dark">Join Now</a>
     </div>
 
@@ -79,7 +92,7 @@
 
     <div class="hero-actions">
       <a href="#contact" class="btn btn-primary">Become a Member</a>
-      <a href="https://wa.me/919130442244" target="_blank" rel="noopener" class="btn btn-outline"><svg class="wa-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.23.62 4.39 1.79 6.28L4 29l7.86-1.75a12 12 0 0 0 4.18.75h.01c6.64 0 12.04-5.4 12.04-12.04C28.09 8.4 22.68 3 16.04 3zm0 22.02h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.66 1.04 1.06-4.54-.24-.38a9.98 9.98 0 0 1-1.53-5.48c0-5.52 4.5-10.02 10.03-10.02 2.68 0 5.2 1.05 7.09 2.94a9.95 9.95 0 0 1 2.94 7.08c0 5.53-4.5 10.02-10.02 10.02h-.01zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg> WhatsApp Us</a>
+      <a href="https://wa.me/919130442244" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-sm icon-whatsapp" aria-hidden="true"><use href="#icon-whatsapp"/></svg> WhatsApp Us</a>
     </div>
   </div>
 
@@ -331,17 +344,21 @@
 
     <div class="contact-grid">
       <a href="tel:+919130442244" class="contact-card reveal">
-        <span class="contact-icon"><svg class="mail-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.05 2.5a7.5 7.5 0 0 1 6.45 6.45M14.05 6.5a3.5 3.5 0 0 1 2.45 2.45M20.5 16.5v2.5a2 2 0 0 1-2.18 2c-3.2-.35-6.28-1.44-8.98-3.18a17.5 17.5 0 0 1-5.16-5.16C2.44 9.96 1.35 6.88 1 3.68A2 2 0 0 1 2.99 1.5h2.5a2 2 0 0 1 2 1.72c.12.9.35 1.78.68 2.62a2 2 0 0 1-.45 2.11L6.6 9.07a13.5 13.5 0 0 0 5.33 5.33l1.12-1.12a2 2 0 0 1 2.11-.45c.84.33 1.72.56 2.62.68a2 2 0 0 1 1.72 2.03z"/></svg></span>
+        <span class="contact-icon contact-icon-call"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg></span>
         <h3>Call Us</h3>
         <p>+91 91304 42244</p>
       </a>
       <a href="https://wa.me/919130442244" target="_blank" rel="noopener" class="contact-card reveal">
-        <span class="contact-icon"><svg class="wa-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.23.62 4.39 1.79 6.28L4 29l7.86-1.75a12 12 0 0 0 4.18.75h.01c6.64 0 12.04-5.4 12.04-12.04C28.09 8.4 22.68 3 16.04 3zm0 22.02h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.66 1.04 1.06-4.54-.24-.38a9.98 9.98 0 0 1-1.53-5.48c0-5.52 4.5-10.02 10.03-10.02 2.68 0 5.2 1.05 7.09 2.94a9.95 9.95 0 0 1 2.94 7.08c0 5.53-4.5 10.02-10.02 10.02h-.01zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg></span>
+        <span class="contact-icon contact-icon-whatsapp">
+          <svg class="icon icon-whatsapp-mark" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.884 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+          </svg>
+        </span>
         <h3>WhatsApp</h3>
         <p>Message us directly</p>
       </a>
       <a href="mailto:sindhi.inter.trade.association@gmail.com" class="contact-card reveal">
-        <span class="contact-icon"><svg class="mail-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 7.29 5.47a1.5 1.5 0 0 0 1.8 0L20.4 7"/></svg></span>
+        <span class="contact-icon contact-icon-email"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg></span>
         <h3>Email</h3>
         <p>sindhi.inter.trade.association@gmail.com</p>
       </a>
@@ -380,8 +397,9 @@
 
     <div>
       <h4>Contact</h4>
-      <a href="tel:+919130442244">+91 91304 42244</a>
-      <a href="mailto:sindhi.inter.trade.association@gmail.com">sindhi.inter.trade.association@gmail.com</a>
+      <a href="tel:+919130442244" class="footer-contact-link"><svg class="icon icon-xs" aria-hidden="true"><use href="#icon-phone"/></svg> +91 91304 42244</a>
+      <a href="https://wa.me/919130442244" target="_blank" rel="noopener" class="footer-contact-link"><svg class="icon icon-xs icon-whatsapp" aria-hidden="true"><use href="#icon-whatsapp"/></svg> WhatsApp</a>
+      <a href="mailto:sindhi.inter.trade.association@gmail.com" class="footer-contact-link"><svg class="icon icon-xs" aria-hidden="true"><use href="#icon-mail"/></svg> sindhi.inter.trade.association@gmail.com</a>
     </div>
   </div>
 
@@ -413,7 +431,7 @@
   </div>
 </footer>
 
-<a href="https://wa.me/919130442244" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp"><svg class="wa-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.23.62 4.39 1.79 6.28L4 29l7.86-1.75a12 12 0 0 0 4.18.75h.01c6.64 0 12.04-5.4 12.04-12.04C28.09 8.4 22.68 3 16.04 3zm0 22.02h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.66 1.04 1.06-4.54-.24-.38a9.98 9.98 0 0 1-1.53-5.48c0-5.52 4.5-10.02 10.03-10.02 2.68 0 5.2 1.05 7.09 2.94a9.95 9.95 0 0 1 2.94 7.08c0 5.53-4.5 10.02-10.02 10.02h-.01zm5.5-7.5c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.35.2 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg></a>
+<a href="https://wa.me/919130442244" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp"><svg class="icon icon-lg" aria-hidden="true"><use href="#icon-whatsapp"/></svg></a>
 <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
 
 <script src="js/main.js"></script>
