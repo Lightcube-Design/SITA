@@ -6,6 +6,15 @@
       "runtimeExecutable": "python3",
       "runtimeArgs": ["-m", "http.server", "8934"],
       "port": 8934
+    },
+    {
+      "name": "vedicmaths-latest-dev",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/Users/sush/.nvm/versions/node/v24.18.0/bin:$PATH && cd '/Users/sush/My Work/project/vedicmaths_latest' && npm run dev"
+      ],
+      "port": 5174
     }
   ]
 }
