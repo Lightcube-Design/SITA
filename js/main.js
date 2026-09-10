@@ -80,3 +80,52 @@ const counterIO = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.5 });
 counters.forEach(el => counterIO.observe(el));
+
+// Culture video / reel gallery
+const videoModal = document.getElementById('videoModal');
+const videoModalBody = document.getElementById('videoModalBody');
+let igEmbedScriptLoaded = false;
+
+function openVideoModal(html) {
+  videoModalBody.innerHTML = html;
+  videoModal.classList.add('open');
+  videoModal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('modal-open');
+}
+
+function closeVideoModal() {
+  videoModal.classList.remove('open');
+  videoModal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('modal-open');
+  videoModalBody.innerHTML = '';
+}
+
+document.querySelectorAll('.video-tile[data-video-src]').forEach(tile => {
+  tile.addEventListener('click', () => {
+    const src = tile.dataset.videoSrc;
+    openVideoModal(`<video src="${src}" controls autoplay playsinline></video>`);
+  });
+});
+
+document.querySelectorAll('.video-tile[data-reel-url]').forEach(tile => {
+  tile.addEventListener('click', () => {
+    const url = tile.dataset.reelUrl;
+    openVideoModal(`<blockquote class="instagram-media" data-instgrm-permalink="${url}" data-instgrm-version="14" style="margin:0;"></blockquote>`);
+    if (window.instgrm && window.instgrm.Embeds) {
+      window.instgrm.Embeds.process();
+    } else if (!igEmbedScriptLoaded) {
+      igEmbedScriptLoaded = true;
+      const script = document.createElement('script');
+      script.src = 'https://www.instagram.com/embed.js';
+      script.async = true;
+      document.body.appendChild(script);
+    }
+  });
+});
+
+videoModal.querySelectorAll('[data-modal-close]').forEach(el =>
+  el.addEventListener('click', closeVideoModal)
+);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && videoModal.classList.contains('open')) closeVideoModal();
+});
