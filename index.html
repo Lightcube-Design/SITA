@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body class="is-loading">
 
@@ -29,6 +29,9 @@
   </symbol>
   <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M18 6 6 18M6 6l12 12"/>
+  </symbol>
+  <symbol id="icon-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m6 9 6 6 6-6"/>
   </symbol>
   <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
@@ -66,12 +69,39 @@
 
     <nav class="nav-links" id="navLinks">
       <a href="#home" class="active">Home</a>
-      <a href="#about">About</a>
-      <a href="#eligibility">Who Can Join</a>
-      <a href="#guidelines">Culture</a>
-      <a href="#membership">Membership</a>
-      <a href="#chapters">Chapters</a>
-      <a href="#contact">Contact</a>
+      <a href="#about">About Us</a>
+
+      <div class="nav-item has-dropdown">
+        <button type="button" class="nav-drop-toggle">Sindhiyat <svg class="icon icon-xs nav-caret" aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+        <div class="nav-dropdown">
+          <a href="#sindhiyat">Introduction</a>
+          <a href="#culture">Culture</a>
+          <a href="#posts">Posts</a>
+          <a href="#videos">Videos</a>
+          <a href="#shortfilms">Shortfilms</a>
+        </div>
+      </div>
+
+      <div class="nav-item has-dropdown">
+        <button type="button" class="nav-drop-toggle">Forum <svg class="icon icon-xs nav-caret" aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+        <div class="nav-dropdown">
+          <a href="#members">Members</a>
+          <a href="#chapters">Chapters</a>
+        </div>
+      </div>
+
+      <div class="nav-item has-dropdown">
+        <button type="button" class="nav-drop-toggle">Contact <svg class="icon icon-xs nav-caret" aria-hidden="true"><use href="#icon-chevron"/></svg></button>
+        <div class="nav-dropdown">
+          <a href="#contact-name">Name</a>
+          <a href="#contact-address">Address</a>
+          <a href="#contact-bank">Bank Details</a>
+          <a href="#membership">Monthly Fees</a>
+          <a href="#contact-venue">Venue</a>
+          <a href="#contact-qr">Payment QR Code</a>
+          <a href="#contact-form">Contact Form</a>
+        </div>
+      </div>
     </nav>
 
     <div class="nav-cta">
@@ -221,11 +251,11 @@
   </div>
 </section>
 
-<!-- ===== GUIDELINES ===== -->
-<section class="section section-dark" id="guidelines">
+<!-- ===== SINDHIYAT (CULTURE & COMMUNITY) ===== -->
+<section class="section section-dark" id="sindhiyat">
   <div class="container">
     <div class="section-head reveal light">
-      <span class="tag tag-light">COMMUNITY CULTURE</span>
+      <span class="tag tag-light">SINDHIYAT · INTRODUCTION</span>
       <h2>A Serious Network, Built on Respect</h2>
       <p>SITA is a 100% professional business network — kept clean, focused and purposeful for every member.</p>
     </div>
@@ -256,9 +286,9 @@
       <p>Members may engage in financial, business, family or personal dealings with one another entirely at their own discretion and risk. Every member is fully responsible and accountable for their own decisions. <strong>SITA, its group, admins and organizers hold no responsibility or liability whatsoever</strong> for any transaction, dispute or dealing between members. Please exercise due diligence before entering into any arrangement.</p>
     </div>
 
-    <div class="culture-gallery reveal">
+    <div class="culture-gallery reveal" id="culture">
       <div class="gallery-head">
-        <span class="tag tag-light">MOMENTS FROM OUR CHAPTERS</span>
+        <span class="tag tag-light">SINDHIYAT · CULTURE</span>
         <h3>Culture in Motion</h3>
         <p>A glimpse of the fun, food and fellowship at our chapter meets — tap any tile to watch.</p>
       </div>
@@ -317,6 +347,51 @@
   </div>
 </section>
 
+<!-- ===== SINDHIYAT · POSTS ===== -->
+<section class="section section-alt" id="posts">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">SINDHIYAT · POSTS</span>
+      <h2>Community Posts</h2>
+      <p>A space for members to share updates, photos and stories from SITA chapters.</p>
+    </div>
+    <div class="coming-soon reveal">
+      <span class="coming-soon-icon">📝</span>
+      <p>We're building this section — member posts will appear here soon.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SINDHIYAT · VIDEOS ===== -->
+<section class="section" id="videos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">SINDHIYAT · VIDEOS</span>
+      <h2>Videos</h2>
+      <p>Longer-form videos from SITA events and chapters.</p>
+    </div>
+    <div class="coming-soon reveal">
+      <span class="coming-soon-icon">🎬</span>
+      <p>We're building this section — videos will appear here soon.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SINDHIYAT · SHORTFILMS ===== -->
+<section class="section section-alt" id="shortfilms">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">SINDHIYAT · SHORTFILMS</span>
+      <h2>Shortfilms</h2>
+      <p>Short films created by and for the SITA community.</p>
+    </div>
+    <div class="coming-soon reveal">
+      <span class="coming-soon-icon">🎞️</span>
+      <p>We're building this section — shortfilms will appear here soon.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ===== MEMBERSHIP / PRICING ===== -->
 <section class="section" id="membership">
   <div class="container">
@@ -369,26 +444,41 @@
   </div>
 </section>
 
-<!-- ===== CHAPTERS ===== -->
-<section class="section section-alt" id="chapters">
+<!-- ===== FORUM · MEMBERS ===== -->
+<section class="section section-alt" id="members">
   <div class="container">
     <div class="section-head reveal">
-      <span class="tag">OUR PRESENCE</span>
+      <span class="tag">FORUM · MEMBERS</span>
+      <h2>Member Directory</h2>
+      <p>A directory of SITA members across chapters.</p>
+    </div>
+    <div class="coming-soon reveal">
+      <span class="coming-soon-icon">👥</span>
+      <p>We're building a member directory — check back soon.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FORUM · CHAPTERS ===== -->
+<section class="section" id="chapters">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">FORUM · CHAPTERS</span>
       <h2>Chapters &amp; Cities</h2>
     </div>
 
     <div class="chapter-grid">
       <div class="chapter-card reveal">
-        <h3>Pune</h3>
+        <h3>Pune 1</h3>
         <p>Meets monthly · Dinner included</p>
       </div>
       <div class="chapter-card reveal">
-        <h3>Pimpri-Chinchwad</h3>
+        <h3>Pune 2</h3>
         <p>Meets monthly · Dinner included</p>
       </div>
-      <div class="chapter-card chapter-more reveal">
-        <h3>Your City Next?</h3>
-        <p>Help us start a new SITA chapter in your city or country.</p>
+      <div class="chapter-card reveal">
+        <h3>Pune 3</h3>
+        <p>Meets monthly · Dinner included</p>
       </div>
     </div>
   </div>
@@ -412,7 +502,35 @@
       <p>Reach out today — our team will guide you through chapters, membership and your first meeting.</p>
     </div>
 
-    <div class="contact-grid">
+    <div class="contact-details-grid reveal">
+      <div class="contact-detail-card" id="contact-name">
+        <span class="contact-detail-tag">NAME</span>
+        <h3>Sindhi International Trade Association (SITA)</h3>
+        <p class="placeholder-note">Registered association name — details to be updated.</p>
+      </div>
+      <div class="contact-detail-card" id="contact-address">
+        <span class="contact-detail-tag">ADDRESS</span>
+        <h3>Address Coming Soon</h3>
+        <p class="placeholder-note">Our registered office address will be published here shortly.</p>
+      </div>
+      <div class="contact-detail-card" id="contact-bank">
+        <span class="contact-detail-tag">BANK DETAILS</span>
+        <h3>Bank Details Coming Soon</h3>
+        <p class="placeholder-note">Account name, number and IFSC code will be shared with confirmed members.</p>
+      </div>
+      <div class="contact-detail-card" id="contact-venue">
+        <span class="contact-detail-tag">VENUE</span>
+        <h3>Venue Details Coming Soon</h3>
+        <p class="placeholder-note">Meeting venue for each chapter will be listed here.</p>
+      </div>
+      <div class="contact-detail-card contact-detail-qr" id="contact-qr">
+        <span class="contact-detail-tag">PAYMENT QR CODE</span>
+        <div class="qr-placeholder">QR</div>
+        <p class="placeholder-note">Scan-to-pay QR code will be added here.</p>
+      </div>
+    </div>
+
+    <div class="contact-grid" id="contact-form">
       <a href="tel:+919130442244" class="contact-card reveal">
         <span class="contact-icon contact-icon-call"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg></span>
         <h3>Call Us</h3>
@@ -452,17 +570,17 @@
 
     <div>
       <h4>Quick Links</h4>
-      <a href="#about">About</a>
-      <a href="#eligibility">Who Can Join</a>
-      <a href="#membership">Membership</a>
-      <a href="#guidelines">Culture</a>
+      <a href="#about">About Us</a>
+      <a href="#sindhiyat">Sindhiyat</a>
+      <a href="#members">Forum</a>
+      <a href="#contact">Contact</a>
     </div>
 
     <div>
       <h4>Chapters</h4>
-      <a href="#chapters">Pune</a>
-      <a href="#chapters">Pimpri-Chinchwad</a>
-      <a href="#contact">Start a New Chapter</a>
+      <a href="#chapters">Pune 1</a>
+      <a href="#chapters">Pune 2</a>
+      <a href="#chapters">Pune 3</a>
     </div>
 
     <div>
@@ -515,6 +633,6 @@
   </div>
 </div>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

@@ -29,6 +29,29 @@ navLinks.querySelectorAll('a').forEach(a =>
   a.addEventListener('click', () => navLinks.classList.remove('open'))
 );
 
+// Nav dropdowns (Sindhiyat / Forum / Contact)
+const navDropdownItems = document.querySelectorAll('.nav-item.has-dropdown');
+navDropdownItems.forEach(item => {
+  const toggle = item.querySelector('.nav-drop-toggle');
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = item.classList.contains('open');
+    navDropdownItems.forEach(other => {
+      if (other !== item) other.classList.remove('open');
+    });
+    item.classList.toggle('open', !isOpen);
+  });
+});
+document.addEventListener('click', () => {
+  navDropdownItems.forEach(item => item.classList.remove('open'));
+});
+navLinks.querySelectorAll('.nav-dropdown a').forEach(a =>
+  a.addEventListener('click', () => {
+    navDropdownItems.forEach(item => item.classList.remove('open'));
+    navLinks.classList.remove('open');
+  })
+);
+
 // Active link highlight on scroll
 const sections = document.querySelectorAll('section[id]');
 const navAnchors = document.querySelectorAll('.nav-links a');
@@ -40,6 +63,10 @@ window.addEventListener('scroll', () => {
   });
   navAnchors.forEach(a => {
     a.classList.toggle('active', a.getAttribute('href') === `#${current}`);
+  });
+  navDropdownItems.forEach(item => {
+    const hasActiveChild = item.querySelector('.nav-dropdown a.active');
+    item.querySelector('.nav-drop-toggle').classList.toggle('active', !!hasActiveChild);
   });
 });
 
