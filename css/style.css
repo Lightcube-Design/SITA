@@ -397,7 +397,12 @@ body.modal-open{overflow:hidden;}
 .contact-detail-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.08em;color:var(--gold);text-transform:uppercase;margin-bottom:10px;}
 .contact-detail-card h3{font-size:1.05rem;color:#fff;margin-bottom:8px;}
 .placeholder-note{color:rgba(255,255,255,.62);font-size:.88rem;}
-.qr-placeholder{width:84px;height:84px;border-radius:14px;border:1.5px dashed rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font-weight:700;color:rgba(255,255,255,.5);margin-bottom:12px;}
+.contact-detail-qr{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.qr-image{width:220px;height:220px;max-width:100%;object-fit:contain;border-radius:14px;background:#fff;padding:10px;margin-bottom:12px;}
+.bank-detail-list{display:flex;flex-direction:column;gap:2px;}
+.bank-detail-list li{display:flex;justify-content:space-between;gap:12px;font-size:.88rem;color:rgba(255,255,255,.85);padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.14);}
+.bank-detail-list li:last-child{border-bottom:none;}
+.bank-detail-list li span{color:rgba(255,255,255,.55);font-weight:600;}
 
 /* ===== Footer ===== */
 .footer{background:#081326;color:rgba(255,255,255,.7);padding:70px 0 0;}
