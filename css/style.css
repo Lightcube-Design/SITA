@@ -403,6 +403,9 @@ body.modal-open{overflow:hidden;}
 .bank-detail-list li{display:flex;justify-content:space-between;gap:12px;font-size:.88rem;color:rgba(255,255,255,.85);padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.14);}
 .bank-detail-list li:last-child{border-bottom:none;}
 .bank-detail-list li span{color:rgba(255,255,255,.55);font-weight:600;}
+.website-list{display:flex;flex-direction:column;gap:2px;margin-bottom:10px;}
+.website-list li{font-size:.9rem;color:rgba(255,255,255,.85);padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.14);word-break:break-word;}
+.website-list li:last-child{border-bottom:none;}
 
 /* ===== Footer ===== */
 .footer{background:#081326;color:rgba(255,255,255,.7);padding:70px 0 0;}
